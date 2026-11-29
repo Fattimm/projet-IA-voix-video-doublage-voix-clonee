@@ -1,5 +1,5 @@
 """Étape ⑦ : reconstruire la vidéo doublée.
-Responsable : Alassane (écrit par Fatoumata le 29/11)
+Responsable : Alassane 
 """
 import subprocess
 

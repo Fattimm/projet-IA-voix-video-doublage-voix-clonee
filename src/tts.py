@@ -1,5 +1,5 @@
 """Étape ⑤ : lire chaque phrase anglaise avec la voix clonée (XTTS-v2).
-Responsable : Alassane (écrit par Fatoumata le 29/11)
+Responsable : Alassane 
 """
 import os
 
